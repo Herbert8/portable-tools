@@ -1,5 +1,10 @@
 # 版本记录
 
+## 2.1.0 · 2026-12-24
+
+- 新增 zot、skopeo、duit、rusdu 和 dua-cli，共收录 49 个工具。
+- 清单目录由 `tools/` 更名为 `catalog/`，各分类内按项目名排序，数字在前，忽略英文大小写。
+
 ## 2.0.0 · 2026-12-24
 
 - 仓库由 `common-tools-extractor` 更名为 `portable-tools`。
