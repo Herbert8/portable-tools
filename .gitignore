@@ -1,0 +1,16 @@
+# 本地凭据与编辑器文件
+access_token.txt
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 历史工作目录、按需下载的工具和临时导出
+/data/
+/dl8/
+/re/
+/tmp_download/
+/artifacts/
+/exports/
