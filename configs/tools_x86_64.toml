@@ -1,0 +1,379 @@
+# 工具提取器配置 - x86_64
+# 此文件定义了 x86_64 架构下需要下载和提取的工具列表
+
+[settings]
+output_path = "output"
+github_token = ""
+github_token_env = "GITHUB_TOKEN"
+
+# ====== 压缩提取类 ======
+# extractor: targz, tarbz, tarxz, zip, zipfile, gz, bin
+
+[[tools]]
+name = "7-Zip"
+homepage = "https://www.7-zip.org/"
+filter = ""
+url = "https://www.7-zip.org/a/7z2407-linux-x64.tar.xz"
+extractor = "tarxz"
+bin_in_archive = "7zzs"
+bin = "7zz"
+
+[[tools]]
+name = "bandwhich"
+homepage = "https://github.com/imsnif/bandwhich"
+filter = "x86_64.*linux-musl"
+url = ""
+extractor = "targz"
+bin_in_archive = "bandwhich"
+bin = "bandwhich"
+
+[[tools]]
+name = "bat"
+homepage = "https://github.com/sharkdp/bat"
+filter = "x86_64.*linux-musl"
+url = ""
+extractor = "targz"
+bin_in_archive = "s|.*/(.*)\\.tar\\.gz|\\1/bat|p"
+bin = "bat"
+
+[[tools]]
+name = "Brook"
+homepage = "https://github.com/txthinking/brook"
+filter = "brook_linux_amd64"
+url = ""
+extractor = "bin"
+bin_in_archive = "linux_amd64"
+bin = "brook"
+
+[[tools]]
+name = "Broot"
+homepage = "https://github.com/Canop/broot"
+filter = ""
+url = ""
+extractor = "zipfile"
+bin_in_archive = "x86_64-unknown-linux-musl/broot"
+bin = "broot"
+
+[[tools]]
+name = "btop"
+homepage = "https://github.com/aristocratos/btop"
+filter = "x86_64.*linux-musl"
+url = ""
+extractor = "tarbz"
+bin_in_archive = "./btop/bin/btop"
+bin = "btop"
+
+[[tools]]
+name = "uutils coreutils"
+homepage = "https://github.com/uutils/coreutils"
+filter = "x86_64.*linux-musl"
+url = ""
+extractor = "targz"
+bin_in_archive = "s|.*/(.*)\\.tar\\.gz|\\1/coreutils|p"
+bin = "coreutils"
+
+[[tools]]
+name = "Curlie"
+homepage = "https://github.com/rs/curlie"
+filter = "linux.*amd64.*tar"
+url = ""
+extractor = "targz"
+bin_in_archive = "curlie"
+bin = "curlie"
+
+[[tools]]
+name = "croc"
+homepage = "https://github.com/schollz/croc"
+filter = "Linux.*64bit"
+url = ""
+extractor = "targz"
+bin_in_archive = "croc"
+bin = "croc"
+
+[[tools]]
+name = "ctop"
+homepage = "https://github.com/bcicen/ctop"
+filter = "linux-amd64"
+url = ""
+extractor = "bin"
+bin_in_archive = ""
+bin = "ctop"
+
+[[tools]]
+name = "delta"
+homepage = "https://github.com/dandavison/delta"
+filter = "linux.*musl"
+url = ""
+extractor = "targz"
+bin_in_archive = "s|.*/(.*)\\.tar\\.gz|\\1/delta|p"
+bin = "delta"
+
+[[tools]]
+name = "Dive"
+homepage = "https://github.com/wagoodman/dive"
+filter = "linux.*amd64.*tar"
+url = ""
+extractor = "targz"
+bin_in_archive = "dive"
+bin = "dive"
+
+[[tools]]
+name = "Docker Compose"
+homepage = "https://docs.docker.com/compose/install/"
+filter = ""
+url = "https://github.com/docker/compose/releases/latest/download/docker-compose-Linux-x86_64"
+extractor = "bin"
+bin_in_archive = ""
+bin = "docker-compose"
+
+[[tools]]
+name = "duf"
+homepage = "https://github.com/muesli/duf"
+filter = "linux.*x86_64"
+url = ""
+extractor = "targz"
+bin_in_archive = "duf"
+bin = "duf"
+
+[[tools]]
+name = "Dust"
+homepage = "https://github.com/bootandy/dust"
+filter = "x86_64.*linux.*musl"
+url = ""
+extractor = "targz"
+bin_in_archive = "s|.*/(.*)\\.tar\\.gz|\\1/dust|p"
+bin = "dust"
+
+[[tools]]
+name = "eza"
+homepage = "https://github.com/eza-community/eza"
+filter = "x86_64.*linux.*musl\\.tar\\.gz"
+url = ""
+extractor = "targz"
+bin_in_archive = "eza"
+bin = "eza"
+
+[[tools]]
+name = "fd"
+homepage = "https://github.com/sharkdp/fd"
+filter = "x86_64.*linux.*musl"
+url = ""
+extractor = "targz"
+bin_in_archive = "s|.*/(.*)\\.tar\\.gz|\\1/fd|p"
+bin = "fd"
+
+[[tools]]
+name = "fzf"
+homepage = "https://github.com/junegunn/fzf"
+filter = "linux.*amd64"
+url = ""
+extractor = "targz"
+bin_in_archive = "fzf"
+bin = "fzf"
+
+[[tools]]
+name = "fx"
+homepage = "https://github.com/antonmedv/fx"
+filter = "linux_amd64"
+url = ""
+extractor = "bin"
+bin_in_archive = ""
+bin = "fx"
+
+[[tools]]
+name = "GitUI"
+homepage = "https://github.com/extrawurst/gitui"
+filter = "linux.*x86_64"
+url = ""
+extractor = "targz"
+bin_in_archive = "./gitui"
+bin = "gitui"
+
+[[tools]]
+name = "Glow"
+homepage = "https://github.com/charmbracelet/glow"
+filter = "Linux_x86_64.*gz$"
+url = ""
+extractor = "targz"
+bin_in_archive = "s|.*/(.*)\\.tar\\.gz|\\1/glow|p"
+bin = "glow"
+
+[[tools]]
+name = "GO Simple Tunnel"
+homepage = "https://github.com/ginuerzh/gost"
+filter = "linux.*amd64\\."
+url = ""
+extractor = "gz"
+bin_in_archive = ""
+bin = "gost"
+
+[[tools]]
+name = "GoTTY"
+homepage = "https://github.com/sorenisanerd/gotty"
+filter = "linux_amd64"
+url = ""
+extractor = "targz"
+bin_in_archive = "./gotty"
+bin = "gotty"
+
+[[tools]]
+name = "GRV"
+homepage = "https://github.com/rgburke/grv"
+filter = "grv.*linux64"
+url = ""
+extractor = "bin"
+bin_in_archive = "linux64"
+bin = "grv"
+
+[[tools]]
+name = "Helix"
+homepage = "https://github.com/helix-editor/helix"
+filter = "x86_64-linux\\.tar\\.xz$"
+url = ""
+extractor = "tarxz"
+bin_in_archive = "s|.*/(.*)\\.tar\\.xz|\\1/hx|p"
+bin = "hx"
+
+[[tools]]
+name = "hexyl"
+homepage = "https://github.com/sharkdp/hexyl"
+filter = "x86_64.*linux.*musl"
+url = ""
+extractor = "targz"
+bin_in_archive = "s|.*/(.*)\\.tar\\.gz|\\1/hexyl|p"
+bin = "hexyl"
+
+[[tools]]
+name = "lazydocker"
+homepage = "https://github.com/jesseduffield/lazydocker"
+filter = "Linux.*x86_64"
+url = ""
+extractor = "targz"
+bin_in_archive = "lazydocker"
+bin = "lazydocker"
+
+[[tools]]
+name = "LF"
+homepage = "https://github.com/gokcehan/lf"
+filter = "linux.*amd64"
+url = ""
+extractor = "targz"
+bin_in_archive = "lf"
+bin = "lf"
+
+[[tools]]
+name = "lnav"
+homepage = "https://github.com/tstack/lnav"
+filter = "linux-musl-x86_64"
+url = ""
+extractor = "zipfile"
+bin_in_archive = "s|.*/(.*)-linux-musl-x86_64.*|\\1/lnav|p"
+bin = "lnav"
+
+[[tools]]
+name = "McFly"
+homepage = "https://github.com/cantino/mcfly"
+filter = "x86_64.*linux"
+url = ""
+extractor = "targz"
+bin_in_archive = "mcfly"
+bin = "mcfly"
+
+[[tools]]
+name = "Ncdu"
+homepage = "https://dev.yorhel.nl/ncdu"
+filter = ""
+url = "https://dev.yorhel.nl/download/ncdu-2.4-linux-x86_64.tar.gz"
+extractor = "targz"
+bin_in_archive = "ncdu"
+bin = "ncdu"
+
+[[tools]]
+name = "procs"
+homepage = "https://github.com/dalance/procs"
+filter = "x86_64-linux"
+url = ""
+extractor = "zip"
+bin_in_archive = "procs"
+bin = "procs"
+
+[[tools]]
+name = "ripgrep"
+homepage = "https://github.com/BurntSushi/ripgrep"
+filter = "x86_64.*linux.*musl.*gz$"
+url = ""
+extractor = "targz"
+bin_in_archive = "s|.*/(.*)\\.tar\\.gz|\\1/rg|p"
+bin = "rg"
+
+[[tools]]
+name = "slirp4netns"
+homepage = "https://github.com/rootless-containers/slirp4netns"
+filter = "slirp4netns-x86_64"
+url = ""
+extractor = "bin"
+bin_in_archive = ""
+bin = "slirp4netns"
+
+[[tools]]
+name = "Starship"
+homepage = "https://github.com/starship/starship"
+filter = "x86_64-unknown-linux-musl.tar.gz$"
+url = ""
+extractor = "targz"
+bin_in_archive = "starship"
+bin = "starship"
+
+[[tools]]
+name = "tailspin"
+homepage = "https://github.com/bensadeh/tailspin"
+filter = "tailspin-x86_64-unknown-linux-musl"
+url = ""
+extractor = "targz"
+bin_in_archive = "tspin"
+bin = "tspin"
+
+[[tools]]
+name = "toybox"
+homepage = "http://landley.net/toybox/"
+filter = ""
+url = "http://landley.net/toybox/bin/toybox-x86_64"
+extractor = "bin"
+bin_in_archive = ""
+bin = "toybox"
+
+[[tools]]
+name = "WebSocat"
+homepage = "https://github.com/vi/websocat"
+filter = "websocat.x86_64.*linux"
+url = ""
+extractor = "bin"
+bin_in_archive = ""
+bin = "websocat"
+
+[[tools]]
+name = "yq"
+homepage = "https://github.com/mikefarah/yq"
+filter = "linux.*amd64.*tar"
+url = ""
+extractor = "targz"
+bin_in_archive = "./yq_linux_amd64"
+bin = "yq"
+
+[[tools]]
+name = "zellij"
+homepage = "https://github.com/zellij-org/zellij"
+filter = "x86_64.*linux.*musl.*tar.*gz"
+url = ""
+extractor = "targz"
+bin_in_archive = "zellij"
+bin = "zellij"
+
+[[tools]]
+name = "zoxide"
+homepage = "https://github.com/ajeetdsouza/zoxide"
+filter = "x86_64.*linux.*musl"
+url = ""
+extractor = "targz"
+bin_in_archive = "zoxide"
+bin = "zoxide"

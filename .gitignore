@@ -1,0 +1,31 @@
+# 编译产物
+/extractor
+/bin/
+/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# Go
+*.test
+*.out
+coverage.*
+
+# 敏感信息
+access_token.txt
+.env
+
+# 本地下载清单、缓存和提取结果
+/data/
+/dl8/
+/re/
+/tmp_download/
+/artifacts/
